@@ -349,9 +349,12 @@
   "MTL367P": null,
   "MTL371P": null,
   "MTL371R": null,
+  "MTL372C": null,
   "MTL372P": null,
   "MTL373C": null,
   "MTL373P": null,
+  "MTL375C": null,
+  "MTL375P": null,
   "NYX371C": null,
   "NYX371D": null,
   "NYX371P": null,
@@ -659,6 +662,8 @@
   "SRN780P": null,
   "SRN781": null,
   "SRN7811": null,
+  "SRN816P": null,
+  "SRN817": null,
   "SRN900": {
     "destination": {
       "alt_feet": 1487.0,
