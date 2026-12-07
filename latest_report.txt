@@ -1,4 +1,4 @@
-✈ Fleet Monitor  2026-12-05 UTC
+✈ Fleet Monitor  2026-12-06 UTC
 ────────────────────────────────────
 
 ▸ ATR-72
@@ -16,7 +16,7 @@ SP-KPR  [SprintAir]  340 A
 SP-KPK  [SprintAir]  340 A
    — полёты не выполнял
 ES-LSA  [Airest]  340 A
-   03:38→05:04  ⟨по плану⟩ BLQ/LIPE → FKB/EDSB  (85мин)  ‹AEG432›
+   — полёты не выполнял
 ES-LSG  [Airest]  340 A
    — полёты не выполнял
 ────────────────────────────────────
@@ -27,8 +27,9 @@ UR-CQD  [Vulkan Air]  An-26 B
 UR-CQE  [Vulkan Air]  Antonov An-26B
    — полёты не выполнял
 UR-CQV  [Vulkan Air]  An-26 B
-   12:35→17:09  EBZU → TNG/GMTT  (274мин)  ‹VKA164›
+   08:28→11:04  TNG/GMTT → SDR/LEXJ  (156мин)  ‹VKA165›
+   12:37→15:17  ~SDR/LEXJ [13км] → (на земле: 51.19,2.82)  (159мин)  ‹VKA165›
 UR-CQZ  [Vulkan Air]  AN-26
    — полёты не выполнял
 ────────────────────────────────────
-[sheets] Добавлена строка за 05.12.2026
+[sheets] Добавлена строка за 06.12.2026
