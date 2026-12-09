@@ -1,4 +1,4 @@
-✈ Fleet Monitor  2026-12-07 UTC
+✈ Fleet Monitor  2026-12-08 UTC
 ────────────────────────────────────
 
 ▸ ATR-72
@@ -8,30 +8,33 @@ ES-NTC  [NyxAir]  ATR 72-500(F)
 
 ▸ Saab 340
 YL-RAG  [RAF Avia]  340 A
-   — полёты не выполнял
+   05:13→09:30  (на земле: 56.45,24.15) → BHX/EGBB  (256мин)  ‹MTL369P›
+   10:58→12:46  BHX/EGBB → ~LFHJ [14км]  (107мин)  ‹MTL369C›
 YL-RAL  [RAF Avia]  340 A
-   09:09→13:37  ⟨по плану⟩ SPU/LDSP → ⟨по плану⟩ OSI/LDOS  (267мин)  ‹TDR818›
+   08:41→09:44  ~LJNM [45км] → ~LSZ/LDLO [36км]  (62мин)  ‹TDR819›
+   15:08→15:21  ~RJK/LDRI [32км] → ~LDZB [37км]  (12мин)  ‹TDR820›
 SP-KPR  [SprintAir]  340 A
-   14:06→15:30  WRO/EPWR → NUE/EDDN  (84мин)  ‹SRN110›
-   16:46→19:53  NUE/EDDN → NYO/ESKN  (187мин)  ‹SRN111›
-   20:34→22:37  NYO/ESKN → WRO/EPWR  (122мин)  ‹SRN112›
-SP-KPK  [SprintAir]  340 A
-   05:12→07:54  CPH/EKCH → AES/ENAL  (161мин)  ‹SRN3272›
-   17:21→19:03  AES/ENAL → CPH/EKCH  (102мин)  ‹SRN3273›
-ES-LSA  [Airest]  340 A
    — полёты не выполнял
+SP-KPK  [SprintAir]  340 A
+   06:47→09:48  CPH/EKCH → ⟨по плану⟩ AES/ENAL  (181мин)  ‹SRN3272›
+   17:35→19:37  AES/ENAL → CPH/EKCH  (121мин)  ‹SRN3273›
+ES-LSA  [Airest]  340 A
+   21:35→22:04  FKB/EDSB → STR/EDDS  (29мин)  ‹AEG231P›
+   23:47→23:59  STR/EDDS → ~EDTC [31км]  (12мин)  ‹AEG231C›
 ES-LSG  [Airest]  340 A
-   20:00→21:18  FKB/EDSB → BLQ/LIPE  (77мин)  ‹AEG431›
+   03:37→05:05  ⟨по плану⟩ BLQ/LIPE → EDTB  (88мин)  ‹AEG432›
 ────────────────────────────────────
 
 ▸ AN-26
 UR-CQD  [Vulkan Air]  An-26 B
    — полёты не выполнял
 UR-CQE  [Vulkan Air]  Antonov An-26B
-   16:20→23:59  SVG/ENZV → ~RGS/LEBG [10км]  (459мин)  ‹VKA150›
+   (-1д) 16:20→01:50  SVG/ENZV → ~TNG/GMTT [24км]  (570мин)  ‹VKA150›
+   10:20→12:52  TNG/GMTT → SDR/LEXJ  (151мин)  ‹VKA151›
+   14:34→17:43  SDR/LEXJ → EBZU  (189мин)  ‹VKA151›
 UR-CQV  [Vulkan Air]  An-26 B
    — полёты не выполнял
 UR-CQZ  [Vulkan Air]  AN-26
    — полёты не выполнял
 ────────────────────────────────────
-[sheets] Добавлена строка за 07.12.2026
+[sheets] Добавлена строка за 08.12.2026

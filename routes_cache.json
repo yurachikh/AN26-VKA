@@ -12,6 +12,8 @@
   "AEG226P": null,
   "AEG227C": null,
   "AEG227T": null,
+  "AEG231C": null,
+  "AEG231P": null,
   "AEG401": {
     "destination": {
       "alt_feet": 741.0,
@@ -348,6 +350,8 @@
   "MTL366P": null,
   "MTL367C": null,
   "MTL367P": null,
+  "MTL369C": null,
+  "MTL369P": null,
   "MTL371P": null,
   "MTL371R": null,
   "MTL372C": null,
