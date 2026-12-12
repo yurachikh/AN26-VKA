@@ -1,4 +1,4 @@
-✈ Fleet Monitor  2026-12-10 UTC
+✈ Fleet Monitor  2026-12-11 UTC
 ────────────────────────────────────
 
 ▸ ATR-72
@@ -8,31 +8,32 @@ ES-NTC  [NyxAir]  ATR 72-500(F)
 
 ▸ Saab 340
 YL-RAG  [RAF Avia]  340 A
-   13:45→16:19  BHX/EGBB → ~GOT/ESGG [17км]  (153мин)  ‹MTL384C›
+   18:55→20:11  ~ESGM [26км] → PAD/EDLP  (76мин)  ‹MTL386P›
 YL-RAL  [RAF Avia]  340 A
-   15:01→15:12  ~RJK/LDRI [26км] → ~LDZB [46км]  (10мин)  ‹TDR820›
+   09:07→13:29  ⟨по плану⟩ SPU/LDSP → ⟨по плану⟩ OSI/LDOS  (261мин)  ‹TDR818›
 SP-KPR  [SprintAir]  340 A
-   — полёты не выполнял
+   18:50→20:48  WRO/EPWR → BRE/EDDW  (117мин)  ‹SRN115›
+   21:25→23:59  BRE/EDDW → DEB/LHDC  (154мин)  ‹SRN116›
 SP-KPK  [SprintAir]  340 A
-   06:47→09:23  CPH/EKCH → AES/ENAL  (155мин)  ‹SRN3272›
-   17:32→19:27  ⟨по плану⟩ AES/ENAL → CPH/EKCH  (114мин)  ‹SRN3273›
+   06:55→09:13  CPH/EKCH → ⟨по плану⟩ AES/ENAL  (138мин)  ‹SRN3272›
+   17:39→19:34  ⟨по плану⟩ AES/ENAL → CPH/EKCH  (114мин)  ‹SRN3273›
 ES-LSA  [Airest]  340 A
-   — полёты не выполнял
+   09:11→11:49  ~OST/EBOS [22км] → ~LHBC [28км]  (158мин)  ‹AEG233P›
+   15:22→18:00  ~LHBC [19км] → EDTB  (158мин)  ‹AEG233C›
 ES-LSG  [Airest]  340 A
-   00:42→05:12  ⟨по плану⟩ EBJ/EKEB → EDTB  (270мин)  ‹AEG403›
-   20:32→23:04  ⟨по плану⟩ FKB/EDSB → ⟨по плану⟩ JKG/ESGJ  (151мин)  ‹AEG401›
+   01:09→05:13  ⟨по плану⟩ EBJ/EKEB → EDTB  (244мин)  ‹AEG403›
 ────────────────────────────────────
 
 ▸ AN-26
 UR-CQD  [Vulkan Air]  An-26 B
    — полёты не выполнял
 UR-CQE  [Vulkan Air]  Antonov An-26B
-   07:30→09:59  ZRH/LSZH → BOD/LFBD  (149мин)  ‹VKA907›
-   11:37→14:07  BOD/LFBD → LPMT  (150мин)  ‹VKA907›
+   10:12→11:03  LPMT → ~LEJU [16км]  (50мин)  ‹VKA908›
 UR-CQV  [Vulkan Air]  An-26 B
-   07:46→10:10  ~TNG/GMTT [13км] → SDR/LEXJ  (143мин)  ‹VKA167›
-   11:57→14:53  ~SDR/LEXJ [12км] → EBZU  (176мин)  ‹VKA167›
+   11:20→15:32  (на земле: 51.20,2.87) → ~AES/ENAL [22км]  (251мин)  ‹VKA102›
+   16:59→20:48  AES/ENAL → KEF/BIKF  (229мин)  ‹VKA103›
 UR-CQZ  [Vulkan Air]  AN-26
-   — полёты не выполнял
+   16:07→19:08  ~LJU/LJLJ [6км] → IST/LTFM  (180мин)  ‹VKA600›
+   20:54→23:59  IST/LTFM → ~LHKD [17км]  (185мин)  ‹VKA601›
 ────────────────────────────────────
-[sheets] Добавлена строка за 10.12.2026
+[sheets] Добавлена строка за 11.12.2026

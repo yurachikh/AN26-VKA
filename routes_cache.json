@@ -15,6 +15,8 @@
   "AEG231C": null,
   "AEG231D": null,
   "AEG231P": null,
+  "AEG233C": null,
+  "AEG233P": null,
   "AEG401": {
     "destination": {
       "alt_feet": 741.0,
@@ -364,6 +366,7 @@
   "MTL382C": null,
   "MTL382P": null,
   "MTL384C": null,
+  "MTL386P": null,
   "NYX371C": null,
   "NYX371D": null,
   "NYX371P": null,
@@ -898,6 +901,8 @@
   "VKA371": null,
   "VKA508": null,
   "VKA509": null,
+  "VKA600": null,
+  "VKA601": null,
   "VKA701": null,
   "VKA702": null,
   "VKA708": null,
