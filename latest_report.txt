@@ -1,4 +1,4 @@
-✈ Fleet Monitor  2026-12-11 UTC
+✈ Fleet Monitor  2026-12-12 UTC
 ────────────────────────────────────
 
 ▸ ATR-72
@@ -8,32 +8,30 @@ ES-NTC  [NyxAir]  ATR 72-500(F)
 
 ▸ Saab 340
 YL-RAG  [RAF Avia]  340 A
-   18:55→20:11  ~ESGM [26км] → PAD/EDLP  (76мин)  ‹MTL386P›
+   00:13→01:53  (на земле: 51.04,9.81) → ~LHMR [29км]  (99мин)  ‹MTL386C›
 YL-RAL  [RAF Avia]  340 A
-   09:07→13:29  ⟨по плану⟩ SPU/LDSP → ⟨по плану⟩ OSI/LDOS  (261мин)  ‹TDR818›
+   — полёты не выполнял
 SP-KPR  [SprintAir]  340 A
-   18:50→20:48  WRO/EPWR → BRE/EDDW  (117мин)  ‹SRN115›
-   21:25→23:59  BRE/EDDW → DEB/LHDC  (154мин)  ‹SRN116›
+   00:53→02:37  DEB/LHDC → WRO/EPWR  (104мин)  ‹SRN117›
 SP-KPK  [SprintAir]  340 A
-   06:55→09:13  CPH/EKCH → ⟨по плану⟩ AES/ENAL  (138мин)  ‹SRN3272›
-   17:39→19:34  ⟨по плану⟩ AES/ENAL → CPH/EKCH  (114мин)  ‹SRN3273›
+   — полёты не выполнял
 ES-LSA  [Airest]  340 A
-   09:11→11:49  ~OST/EBOS [22км] → ~LHBC [28км]  (158мин)  ‹AEG233P›
-   15:22→18:00  ~LHBC [19км] → EDTB  (158мин)  ‹AEG233C›
+   — полёты не выполнял
 ES-LSG  [Airest]  340 A
-   01:09→05:13  ⟨по плану⟩ EBJ/EKEB → EDTB  (244мин)  ‹AEG403›
+   — полёты не выполнял
 ────────────────────────────────────
 
 ▸ AN-26
 UR-CQD  [Vulkan Air]  An-26 B
    — полёты не выполнял
 UR-CQE  [Vulkan Air]  Antonov An-26B
-   10:12→11:03  LPMT → ~LEJU [16км]  (50мин)  ‹VKA908›
+   — полёты не выполнял
 UR-CQV  [Vulkan Air]  An-26 B
-   11:20→15:32  (на земле: 51.20,2.87) → ~AES/ENAL [22км]  (251мин)  ‹VKA102›
-   16:59→20:48  AES/ENAL → KEF/BIKF  (229мин)  ‹VKA103›
+   11:52→12:31  KEF/BIKF → (в воздухе: 63.58,-27.08)  (38мин)  ‹VKA103›
+   19:17→19:29  (на земле: 53.47,-60.05) → YYR/CYYR  (11мин)  ‹VKA103›
 UR-CQZ  [Vulkan Air]  AN-26
-   16:07→19:08  ~LJU/LJLJ [6км] → IST/LTFM  (180мин)  ‹VKA600›
-   20:54→23:59  IST/LTFM → ~LHKD [17км]  (185мин)  ‹VKA601›
+   (-1д) 20:54→00:22  IST/LTFM → BTS/LZIB  (207мин)  ‹VKA601›
+   12:04→16:50  BTS/LZIB → SVG/ENZV  (285мин)  ‹VKA601›
+   17:57→21:55  SVG/ENZV → KEF/BIKF  (237мин)  ‹VKA601›
 ────────────────────────────────────
-[sheets] Добавлена строка за 11.12.2026
+[sheets] Добавлена строка за 12.12.2026
