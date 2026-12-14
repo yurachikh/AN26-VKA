@@ -1,4 +1,4 @@
-✈ Fleet Monitor  2026-12-12 UTC
+✈ Fleet Monitor  2026-12-13 UTC
 ────────────────────────────────────
 
 ▸ ATR-72
@@ -8,11 +8,11 @@ ES-NTC  [NyxAir]  ATR 72-500(F)
 
 ▸ Saab 340
 YL-RAG  [RAF Avia]  340 A
-   00:13→01:53  (на земле: 51.04,9.81) → ~LHMR [29км]  (99мин)  ‹MTL386C›
+   — полёты не выполнял
 YL-RAL  [RAF Avia]  340 A
    — полёты не выполнял
 SP-KPR  [SprintAir]  340 A
-   00:53→02:37  DEB/LHDC → WRO/EPWR  (104мин)  ‹SRN117›
+   — полёты не выполнял
 SP-KPK  [SprintAir]  340 A
    — полёты не выполнял
 ES-LSA  [Airest]  340 A
@@ -27,11 +27,11 @@ UR-CQD  [Vulkan Air]  An-26 B
 UR-CQE  [Vulkan Air]  Antonov An-26B
    — полёты не выполнял
 UR-CQV  [Vulkan Air]  An-26 B
-   11:52→12:31  KEF/BIKF → (в воздухе: 63.58,-27.08)  (38мин)  ‹VKA103›
-   19:17→19:29  (на земле: 53.47,-60.05) → YYR/CYYR  (11мин)  ‹VKA103›
+   12:02→12:13  YYR/CYYR → YYR/CYYR  (11мин)  ‹VKA103›
+   14:28→18:07  YYR/CYYR → YUL/CYUL  (219мин)  ‹VKA103›
+   20:41→23:59  YUL/CYUL → ~16OH [16км]  (198мин)  ‹VKA103›
 UR-CQZ  [Vulkan Air]  AN-26
-   (-1д) 20:54→00:22  IST/LTFM → BTS/LZIB  (207мин)  ‹VKA601›
-   12:04→16:50  BTS/LZIB → SVG/ENZV  (285мин)  ‹VKA601›
-   17:57→21:55  SVG/ENZV → KEF/BIKF  (237мин)  ‹VKA601›
+   13:05→13:41  KEF/BIKF → (в воздухе: 63.49,-26.67)  (35мин)  ‹VKA601›
+   20:43→21:20  (в воздухе: 49.21,-52.07) → YYT/CYYT  (36мин)  ‹VKA601›
 ────────────────────────────────────
-[sheets] Добавлена строка за 12.12.2026
+[sheets] Добавлена строка за 13.12.2026
