@@ -1,4 +1,4 @@
-✈ Fleet Monitor  2026-12-15 UTC
+✈ Fleet Monitor  2026-12-16 UTC
 ────────────────────────────────────
 
 ▸ ATR-72
@@ -10,22 +10,17 @@ ES-NTC  [NyxAir]  ATR 72-500(F)
 YL-RAG  [RAF Avia]  340 A
    — полёты не выполнял
 YL-RAL  [RAF Avia]  340 A
-   08:58→10:04  ⟨по плану⟩ RJK/LDRI → ⟨по плану⟩ DBV/LDDU  (66мин)  ‹TDR821›
-   15:29→15:41  ~RJK/LDRI [5км] → ~LDRO [53км]  (12мин)  ‹TDR820›
+   — полёты не выполнял
 SP-KPR  [SprintAir]  340 A
-   12:59→14:13  WRO/EPWR → KSC/LZKZ  (73мин)  ‹SRN154›
-   17:40→19:35  KSC/LZKZ → POZ/EPPO  (114мин)  ‹SRN155›
-   20:27→21:57  POZ/EPPO → MMX/ESMS  (90мин)  ‹SRN155›
-   22:40→23:38  MMX/ESMS → JKG/ESGJ  (58мин)  ‹SRN155›
+   12:30→14:40  JKG/ESGJ → WRO/EPWR  (130мин)  ‹SRN156›
 SP-KPK  [SprintAir]  340 A
-   06:48→08:54  CPH/EKCH → ⟨по плану⟩ AES/ENAL  (126мин)  ‹SRN3272›
-   17:44→19:20  ⟨по плану⟩ AES/ENAL → CPH/EKCH  (95мин)  ‹SRN3273›
+   06:38→08:57  CPH/EKCH → ⟨по плану⟩ AES/ENAL  (138мин)  ‹SRN3272›
+   17:23→19:30  ⟨по плану⟩ AES/ENAL → CPH/EKCH  (127мин)  ‹SRN3273›
 ES-LSA  [Airest]  340 A
-   09:29→12:02  EDTB → LPL/EGGP  (152мин)  ‹AEG236P›
-   13:34→16:56  LPL/EGGP → QGY/LHPR  (201мин)  ‹AEG236C›
+   13:39→15:29  ~QGY/LHPR [3км] → BGY/LIME  (110мин)  ‹AEG235P›
 ES-LSG  [Airest]  340 A
-   01:31→05:23  ⟨по плану⟩ EBJ/EKEB → EDTB  (231мин)  ‹AEG403›
-   20:27→22:49  EDTB → ⟨по плану⟩ JKG/ESGJ  (142мин)  ‹AEG401›
+   00:58→05:32  ⟨по плану⟩ EBJ/EKEB → EDTB  (273мин)  ‹AEG403›
+   20:03→22:19  ⟨по плану⟩ FKB/EDSB → ⟨по плану⟩ JKG/ESGJ  (135мин)  ‹AEG401›
 ────────────────────────────────────
 
 ▸ AN-26
@@ -36,7 +31,7 @@ UR-CQE  [Vulkan Air]  Antonov An-26B
 UR-CQV  [Vulkan Air]  An-26 B
    — полёты не выполнял
 UR-CQZ  [Vulkan Air]  AN-26
-   09:44→10:17  YYT/CYYT → (в воздухе: 49.21,-52.28)  (32мин)  ‹VKA602›
-   17:40→18:14  (в воздухе: 63.56,-26.66) → KEF/BIKF  (34мин)  ‹VKA602›
+   09:13→12:56  KEF/BIKF → BGO/ENBR  (222мин)  ‹VKA602›
+   14:27→18:32  BGO/ENBR → KEF/BIKF  (244мин)  ‹VKA603›
 ────────────────────────────────────
-[sheets] Обновлена строка за 15.12.2026
+[sheets] Добавлена строка за 16.12.2026
