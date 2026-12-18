@@ -1,4 +1,4 @@
-✈ Fleet Monitor  2026-12-16 UTC
+✈ Fleet Monitor  2026-12-17 UTC
 ────────────────────────────────────
 
 ▸ ATR-72
@@ -10,17 +10,19 @@ ES-NTC  [NyxAir]  ATR 72-500(F)
 YL-RAG  [RAF Avia]  340 A
    — полёты не выполнял
 YL-RAL  [RAF Avia]  340 A
-   — полёты не выполнял
+   08:18→08:53  ~LHSK [9км] → ~LDRG [14км]  (34мин)  ‹TDR819›
+   14:26→15:36  ~RJK/LDRI [27км] → ~LDZB [42км]  (69мин)  ‹TDR820›
 SP-KPR  [SprintAir]  340 A
-   12:30→14:40  JKG/ESGJ → WRO/EPWR  (130мин)  ‹SRN156›
+   — полёты не выполнял
 SP-KPK  [SprintAir]  340 A
-   06:38→08:57  CPH/EKCH → ⟨по плану⟩ AES/ENAL  (138мин)  ‹SRN3272›
-   17:23→19:30  ⟨по плану⟩ AES/ENAL → CPH/EKCH  (127мин)  ‹SRN3273›
+   06:43→08:37  CPH/EKCH → ⟨по плану⟩ AES/ENAL  (114мин)  ‹SRN3272›
+   17:50→19:30  ⟨по плану⟩ AES/ENAL → CPH/EKCH  (99мин)  ‹SRN3273›
 ES-LSA  [Airest]  340 A
-   13:39→15:29  ~QGY/LHPR [3км] → BGY/LIME  (110мин)  ‹AEG235P›
+   12:00→15:07  ~LILB [7км] → MAD/LEMD  (187мин)  ‹AEG235C›
+   16:57→19:43  ~MAD/LEMD [4км] → EDTB  (166мин)  ‹AEG235D›
 ES-LSG  [Airest]  340 A
-   00:58→05:32  ⟨по плану⟩ EBJ/EKEB → EDTB  (273мин)  ‹AEG403›
-   20:03→22:19  ⟨по плану⟩ FKB/EDSB → ⟨по плану⟩ JKG/ESGJ  (135мин)  ‹AEG401›
+   01:14→05:49  ⟨по плану⟩ EBJ/EKEB → EDTB  (275мин)  ‹AEG403›
+   20:06→22:20  ⟨по плану⟩ FKB/EDSB → ⟨по плану⟩ JKG/ESGJ  (133мин)  ‹AEG401›
 ────────────────────────────────────
 
 ▸ AN-26
@@ -31,7 +33,7 @@ UR-CQE  [Vulkan Air]  Antonov An-26B
 UR-CQV  [Vulkan Air]  An-26 B
    — полёты не выполнял
 UR-CQZ  [Vulkan Air]  AN-26
-   09:13→12:56  KEF/BIKF → BGO/ENBR  (222мин)  ‹VKA602›
-   14:27→18:32  BGO/ENBR → KEF/BIKF  (244мин)  ‹VKA603›
+   10:58→11:32  KEF/BIKF → (в воздухе: 63.52,-26.70)  (34мин)  ‹VKA603›
+   19:23→20:01  (в воздухе: 49.62,-52.15) → YYT/CYYT  (38мин)  ‹VKA603›
 ────────────────────────────────────
-[sheets] Добавлена строка за 16.12.2026
+[sheets] Добавлена строка за 17.12.2026
