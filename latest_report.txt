@@ -1,4 +1,4 @@
-✈ Fleet Monitor  2026-12-20 UTC
+✈ Fleet Monitor  2026-12-21 UTC
 ────────────────────────────────────
 
 ▸ ATR-72
@@ -10,26 +10,28 @@ ES-NTC  [NyxAir]  ATR 72-500(F)
 YL-RAG  [RAF Avia]  340 A
    — полёты не выполнял
 YL-RAL  [RAF Avia]  340 A
-   — полёты не выполнял
+   01:52→06:02  ~EPSU [17км] → ~PEV/LHPP [48км]  (249мин)  ‹MTL371P›
+   10:13→13:37  ⟨по плану⟩ SPU/LDSP → ⟨по плану⟩ OSI/LDOS  (203мин)  ‹TDR818›
 SP-KPR  [SprintAir]  340 A
    — полёты не выполнял
 SP-KPK  [SprintAir]  340 A
-   — полёты не выполнял
+   04:57→06:48  CPH/EKCH → ⟨по плану⟩ AES/ENAL  (111мин)  ‹SRN3272›
+   17:59→19:35  ⟨по плану⟩ AES/ENAL → CPH/EKCH  (95мин)  ‹SRN3273›
 ES-LSA  [Airest]  340 A
    — полёты не выполнял
 ES-LSG  [Airest]  340 A
-   — полёты не выполнял
+   20:34→23:03  ⟨по плану⟩ FKB/EDSB → ⟨по плану⟩ JKG/ESGJ  (149мин)  ‹AEG401›
 ────────────────────────────────────
 
 ▸ AN-26
 UR-CQD  [Vulkan Air]  An-26 B
    — полёты не выполнял
 UR-CQE  [Vulkan Air]  Antonov An-26B
-   — полёты не выполнял
+   11:52→16:16  HHN/EDFH → OPO/LPPR  (263мин)  ‹VKA197›
+   18:01→21:58  OPO/LPPR → LPA/GCLP  (237мин)  ‹VKA197›
 UR-CQV  [Vulkan Air]  An-26 B
    — полёты не выполнял
 UR-CQZ  [Vulkan Air]  AN-26
-   04:47→09:29  KEF/BIKF → (на земле: 51.19,2.83)  (282мин)  ‹VKA604›
-   11:14→14:04  EBZU → PZY/LZPP  (169мин)  ‹VKA604›
+   12:39→15:53  PZY/LZPP → IST/LTFM  (193мин)  ‹VKA604›
 ────────────────────────────────────
-[sheets] Добавлена строка за 20.12.2026
+[sheets] Добавлена строка за 21.12.2026
