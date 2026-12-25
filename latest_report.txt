@@ -1,4 +1,4 @@
-✈ Fleet Monitor  2026-12-23 UTC
+✈ Fleet Monitor  2026-12-24 UTC
 ────────────────────────────────────
 
 ▸ ATR-72
@@ -8,19 +8,17 @@ ES-NTC  [NyxAir]  ATR 72-500(F)
 
 ▸ Saab 340
 YL-RAG  [RAF Avia]  340 A
-   — полёты не выполнял
+   17:08→19:49  ~PEV/LHPP [33км] → ~EVRS [20км]  (161мин)  ‹MTL371P›
 YL-RAL  [RAF Avia]  340 A
-   — полёты не выполнял
+   08:39→09:55  ~LJNM [49км] → ~LSZ/LDLO [38км]  (75мин)  ‹TDR819›
 SP-KPR  [SprintAir]  340 A
    — полёты не выполнял
 SP-KPK  [SprintAir]  340 A
-   06:52→08:34  CPH/EKCH → ⟨по плану⟩ AES/ENAL  (101мин)  ‹SRN3272›
-   17:46→19:28  ⟨по плану⟩ AES/ENAL → CPH/EKCH  (102мин)  ‹SRN3273›
+   — полёты не выполнял
 ES-LSA  [Airest]  340 A
    — полёты не выполнял
 ES-LSG  [Airest]  340 A
-   01:03→05:17  ⟨по плану⟩ EBJ/EKEB → EDTB  (253мин)  ‹AEG403›
-   19:55→22:36  ⟨по плану⟩ FKB/EDSB → ⟨по плану⟩ JKG/ESGJ  (160мин)  ‹AEG401›
+   00:30→05:13  ⟨по плану⟩ EBJ/EKEB → EDTB  (283мин)  ‹AEG403›
 ────────────────────────────────────
 
 ▸ AN-26
@@ -31,6 +29,6 @@ UR-CQE  [Vulkan Air]  Antonov An-26B
 UR-CQV  [Vulkan Air]  An-26 B
    — полёты не выполнял
 UR-CQZ  [Vulkan Air]  AN-26
-   00:20→03:27  EBBW → PIK/EGPK  (187мин)  ‹VKA401›
+   — полёты не выполнял
 ────────────────────────────────────
-[sheets] Добавлена строка за 23.12.2026
+[sheets] Добавлена строка за 24.12.2026
