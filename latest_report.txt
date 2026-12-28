@@ -1,4 +1,4 @@
-✈ Fleet Monitor  2026-12-26 UTC
+✈ Fleet Monitor  2026-12-27 UTC
 ────────────────────────────────────
 
 ▸ ATR-72
@@ -14,7 +14,7 @@ YL-RAL  [RAF Avia]  340 A
 SP-KPR  [SprintAir]  340 A
    — полёты не выполнял
 SP-KPK  [SprintAir]  340 A
-   — полёты не выполнял
+   13:12→14:59  CPH/EKCH → WAW/EPWA  (107мин)  ‹SRN771P›
 ES-LSA  [Airest]  340 A
    — полёты не выполнял
 ES-LSG  [Airest]  340 A
@@ -31,4 +31,4 @@ UR-CQV  [Vulkan Air]  An-26 B
 UR-CQZ  [Vulkan Air]  AN-26
    — полёты не выполнял
 ────────────────────────────────────
-[sheets] Добавлена строка за 26.12.2026
+[sheets] Добавлена строка за 27.12.2026
