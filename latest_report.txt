@@ -1,4 +1,4 @@
-✈ Fleet Monitor  2026-12-28 UTC
+✈ Fleet Monitor  2026-12-29 UTC
 ────────────────────────────────────
 
 ▸ ATR-72
@@ -10,15 +10,17 @@ ES-NTC  [NyxAir]  ATR 72-500(F)
 YL-RAG  [RAF Avia]  340 A
    — полёты не выполнял
 YL-RAL  [RAF Avia]  340 A
-   10:22→13:36  ⟨по плану⟩ SPU/LDSP → ⟨по плану⟩ OSI/LDOS  (193мин)  ‹TDR818›
+   08:38→09:52  ~RJK/LDRI [33км] → ~LDRO [36км]  (73мин)  ‹TDR819›
 SP-KPR  [SprintAir]  340 A
    — полёты не выполнял
 SP-KPK  [SprintAir]  340 A
    — полёты не выполнял
 ES-LSA  [Airest]  340 A
-   20:32→23:07  FKB/EDSB → ⟨по плану⟩ JKG/ESGJ  (155мин)  ‹AEG401›
+   00:52→05:16  ⟨по плану⟩ EBJ/EKEB → EDTB  (263мин)  ‹AEG403›
+   20:30→22:58  FKB/EDSB → ⟨по плану⟩ JKG/ESGJ  (147мин)  ‹AEG401›
 ES-LSG  [Airest]  340 A
-   20:11→21:23  FKB/EDSB → BLQ/LIPE  (71мин)  ‹AEG431›
+   03:33→05:09  ⟨по плану⟩ BLQ/LIPE → EDTB  (95мин)  ‹AEG432›
+   20:09→21:24  ⟨по плану⟩ FKB/EDSB → ⟨по плану⟩ BLQ/LIPE  (74мин)  ‹AEG431›
 ────────────────────────────────────
 
 ▸ AN-26
@@ -31,4 +33,4 @@ UR-CQV  [Vulkan Air]  An-26 B
 UR-CQZ  [Vulkan Air]  AN-26
    — полёты не выполнял
 ────────────────────────────────────
-[sheets] Добавлена строка за 28.12.2026
+[sheets] Добавлена строка за 29.12.2026
